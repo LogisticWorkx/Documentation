@@ -6,11 +6,7 @@ Studenten binnen dezelfde klas kunnen tijdens de training wisselen tussen gebrui
 
 Klassen worden aangemaakt en beheerd in het **Training Workx-portaal**.
 
-U kunt het portaal bereiken via:
-
-- Logistic Workx: portal.logisticworkx.com
-
-- Cleaning Workx: portal.cleaningworkx.com
+U kunt het portaal bereiken via portal.trainingworkx.com.
 
 ---
 

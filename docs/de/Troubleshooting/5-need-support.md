@@ -8,7 +8,7 @@ Wenn Sie in diesem Hilfecenter nicht die gewünschte Hilfe gefunden haben, helfe
 
 Sie benötigen Hilfe, aber es hat bis morgen Zeit? Dann kontaktieren Sie uns bitte per E-Mail. <br>Wir melden uns innerhalb von 24 Stunden bei Ihnen.
 
-- **E-Mail:** support@cleaningworkx.com
+- **E-Mail:** support@trainingworkx.com
 
 Bei dringenden Fragen rufen Sie uns gerne an.
 

@@ -4,10 +4,7 @@ The Training Workx portal allows trainers to view the progress and results of ea
 
 Results show how often a student trained, which modules were completed, and the scores achieved.
 
-You can access the portal at:
-
-- Logistic Workx: portal.logisticworkx.com  
-- Cleaning Workx: portal.cleaningworkx.com  
+You can access the portal at portal.trainingworkx.com.
 
 ---
 

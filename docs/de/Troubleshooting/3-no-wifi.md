@@ -61,6 +61,6 @@ Sie können den Offline-Modus erzwingen, indem Sie unten links **Einstellungen**
 
 ---
 
-Wenn Sie dauerhaft Probleme mit der Internetverbindung haben, wenden Sie sich bitte an support@cleaningworkx.com – wir helfen Ihnen gerne, das Problem zu beheben.
+Wenn Sie dauerhaft Probleme mit der Internetverbindung haben, wenden Sie sich bitte an support@trainingworkx.com – wir helfen Ihnen gerne, das Problem zu beheben.
 
 ---

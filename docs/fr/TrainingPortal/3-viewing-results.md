@@ -4,10 +4,7 @@ Le portail Training Workx permet aux formateurs de consulter la progression et l
 
 Les résultats indiquent à quelle fréquence un stagiaire s'est formé, quels modules ont été terminés et quels scores ont été obtenus.
 
-Vous pouvez accéder au portail à l'adresse suivante :
-
-- Logistic Workx : portal.logisticworkx.com  
-- Cleaning Workx : portal.cleaningworkx.com  
+Vous pouvez accéder au portail à l'adresse portal.trainingworkx.com.
 
 ---
 

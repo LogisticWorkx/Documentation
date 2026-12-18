@@ -4,10 +4,7 @@ Voordat deelnemers met de training kunnen beginnen, moeten zij eerst worden aang
 
 Hierdoor kan het systeem de voortgang en resultaten van iedere deelnemer bijhouden.
 
-Je kunt het portaal openen via:
-
-- Logistic Workx: portal.logisticworkx.com
-- Cleaning Workx: portal.cleaningworkx.com
+Je kunt het portaal openen via portal.trainingworkx.com.
 
 ---
 

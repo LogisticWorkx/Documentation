@@ -3,10 +3,7 @@
 Bevor Teilnehmer mit dem Training beginnen können, müssen sie zuerst im **Training Workx-Portal** angelegt werden.  
 So kann das System den Trainingsfortschritt und die Ergebnisse jedes Teilnehmers erfassen.
 
-Sie erreichen das Portal unter:
-
-- Logistic Workx: portal.logisticworkx.com  
-- Cleaning Workx: portal.cleaningworkx.com  
+Sie erreichen das Portal unter portal.trainingworkx.com.
 
 ---
 

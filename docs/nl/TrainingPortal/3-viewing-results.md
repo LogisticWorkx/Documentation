@@ -4,11 +4,7 @@ Het Training Workx-portaal stelt trainers in staat de voortgang en resultaten va
 
 De resultaten tonen hoe vaak een cursist heeft getraind, welke modules zijn voltooid en de behaalde scores.
 
-U kunt het portaal bereiken via:
-
-- Logistic Workx: portal.logisticworkx.com
-
-- Cleaning Workx: portal.cleaningworkx.com
+U kunt het portaal bereiken via portal.trainingworkx.com.
 
 ---
 

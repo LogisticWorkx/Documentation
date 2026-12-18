@@ -9,10 +9,7 @@ There are two types of training programs:
 
 Training programs are managed through the **Training Workx portal**.
 
-You can access the portal at:
-
-- Logistic Workx: portal.logisticworkx.com
-- Cleaning Workx: portal.cleaningworkx.com
+You can access the portal at portal.trainingworkx.com.
 
 ---
 

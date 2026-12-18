@@ -3,10 +3,7 @@
 Before students can start training, they must first be created in the **Training Workx portal**.  
 This allows the system to track training progress and results for each student.
 
-You can access the portal at:
-
-- Logistic Workx: portal.logisticworkx.com  
-- Cleaning Workx: portal.cleaningworkx.com  
+You can access the portal at portal.trainingworkx.com.
 
 ---
 

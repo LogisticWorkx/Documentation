@@ -5,10 +5,7 @@ Teilnehmer derselben Klasse können während des Trainings zwischen Benutzern we
 
 Klassen werden im **Training Workx-Portal** angelegt und verwaltet.
 
-Sie erreichen das Portal unter:
-
-- Logistic Workx: portal.logisticworkx.com  
-- Cleaning Workx: portal.cleaningworkx.com  
+Sie erreichen das Portal unter portal.trainingworkx.com.
 
 ---
 

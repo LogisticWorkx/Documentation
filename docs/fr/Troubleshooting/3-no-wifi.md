@@ -61,6 +61,6 @@ Vous pouvez forcer le mode hors ligne en sélectionnant **Paramètres** en bas �
 
 ---
 
-Si les problèmes de connexion Internet persistent, contactez support@cleaningworkx.com et nous vous aiderons à les résoudre.
+Si les problèmes de connexion Internet persistent, contactez support@trainingworkx.com et nous vous aiderons à les résoudre.
 
 ---

@@ -9,10 +9,7 @@ Es gibt zwei Arten von Trainingsprogrammen:
 
 Trainingsprogramme werden im **Training Workx-Portal** verwaltet.
 
-Sie erreichen das Portal unter:
-
-- Logistic Workx: portal.logisticworkx.com
-- Cleaning Workx: portal.cleaningworkx.com
+Sie erreichen das Portal unter portal.trainingworkx.com.
 
 ---
 

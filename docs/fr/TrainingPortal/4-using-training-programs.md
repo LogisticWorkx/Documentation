@@ -9,10 +9,7 @@ Il existe deux types de programmes de formation :
 
 Les programmes de formation sont gérés dans le **portail Training Workx**.
 
-Vous pouvez accéder au portail à l'adresse suivante :
-
-- Logistic Workx : portal.logisticworkx.com
-- Cleaning Workx : portal.cleaningworkx.com
+Vous pouvez accéder au portail à l'adresse portal.trainingworkx.com.
 
 ---
 

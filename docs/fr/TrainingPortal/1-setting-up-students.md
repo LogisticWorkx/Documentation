@@ -3,10 +3,7 @@
 Avant de pouvoir commencer la formation, les stagiaires doivent d'abord être créés dans le **portail Training Workx**.  
 Le système peut ainsi suivre la progression et les résultats de chaque stagiaire.
 
-Vous pouvez accéder au portail à l'adresse suivante :
-
-- Logistic Workx : portal.logisticworkx.com  
-- Cleaning Workx : portal.cleaningworkx.com  
+Vous pouvez accéder au portail à l'adresse portal.trainingworkx.com.
 
 ---
 

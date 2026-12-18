@@ -4,10 +4,7 @@ Im Training Workx-Portal können Trainer den Fortschritt und die Ergebnisse jede
 
 Die Ergebnisse zeigen, wie oft ein Teilnehmer trainiert hat, welche Module abgeschlossen wurden und welche Punktzahlen erreicht wurden.
 
-Sie erreichen das Portal unter:
-
-- Logistic Workx: portal.logisticworkx.com  
-- Cleaning Workx: portal.cleaningworkx.com  
+Sie erreichen das Portal unter portal.trainingworkx.com.
 
 ---
 

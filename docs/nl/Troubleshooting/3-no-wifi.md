@@ -68,6 +68,6 @@ U kunt de offline modus forceren door linksonder **Instellingen** te selecteren 
 
 ---
 
-Als je aanhoudende problemen met je internetverbinding ondervindt, neem dan contact op met support@cleaningworkx.com. Wij helpen je graag verder.
+Als je aanhoudende problemen met je internetverbinding ondervindt, neem dan contact op met support@trainingworkx.com. Wij helpen je graag verder.
 
 ---

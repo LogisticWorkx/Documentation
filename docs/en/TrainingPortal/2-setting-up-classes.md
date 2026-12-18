@@ -5,10 +5,7 @@ Students within the same class can switch between users during training.
 
 Classes are created and managed in the **Training Workx portal**.
 
-You can access the portal at:
-
-- Logistic Workx: portal.logisticworkx.com  
-- Cleaning Workx: portal.cleaningworkx.com  
+You can access the portal at portal.trainingworkx.com.
 
 ---
 

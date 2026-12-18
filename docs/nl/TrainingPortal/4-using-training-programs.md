@@ -9,10 +9,7 @@ Er zijn twee soorten trainingprogramma's:
 
 Trainingprogramma's worden beheerd via het **Training Workx-portaal**.
 
-Je kunt het portaal openen via:
-
-- Logistic Workx: portal.logisticworkx.com
-- Cleaning Workx: portal.cleaningworkx.com
+Je kunt het portaal openen via portal.trainingworkx.com.
 
 ---
 

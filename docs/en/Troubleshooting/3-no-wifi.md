@@ -61,6 +61,6 @@ You can force offline mode by selecting **Settings** on the bottom left and then
 
 ---
 
-If you get stuck with persistent internet connection issues, please contact support@cleaningworkx.com and we will help you get it fixed.
+If you get stuck with persistent internet connection issues, please contact support@trainingworkx.com and we will help you get it fixed.
 
 ---

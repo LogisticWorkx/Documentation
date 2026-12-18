@@ -5,10 +5,7 @@ Les stagiaires d'une même classe peuvent passer d'un utilisateur à l'autre pen
 
 Les classes sont créées et gérées dans le **portail Training Workx**.
 
-Vous pouvez accéder au portail à l'adresse suivante :
-
-- Logistic Workx : portal.logisticworkx.com  
-- Cleaning Workx : portal.cleaningworkx.com  
+Vous pouvez accéder au portail à l'adresse portal.trainingworkx.com.
 
 ---
 
