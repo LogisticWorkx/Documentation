@@ -1387,7 +1387,7 @@
   <span class="md-ellipsis">
     
   
-    4. Registering a headset
+    4. Installing your app
   
 
     
@@ -1667,7 +1667,8 @@
 
 
 <h1 id="connecting-your-own-vr-app">Connecting your own VR app</h1>
-<p>This guide is for Unity developers who make their own VR app and want to use it with the Training Workx portal, Launcher and Watcher. You will connect your app, show it live on the box and send training results to the portal.</p>
+<p>This guide is for developers who make their own VR app and want to use it with the Training Workx portal, Launcher and Watcher. You will connect your app, show it live on the box and send training results to the portal.</p>
+<p>At the moment we support apps made with <strong>Unity</strong>. Support for <strong>Unreal Engine</strong> is coming soon.</p>
 <hr />
 <h2 id="how-it-fits-together">How it fits together</h2>
 <table>
@@ -1688,7 +1689,7 @@
 </tr>
 <tr>
 <td><strong>Watcher package</strong></td>
-<td>A Unity package in your app. It registers the headset, gets the current student, sends results and streams the view of the headset.</td>
+<td>A package from us that you add to your app. It connects the headset to the portal, gets the current student, sends results and streams the view of the headset.</td>
 </tr>
 <tr>
 <td><strong>Watcher</strong></td>
@@ -1705,9 +1706,9 @@
 <h2 id="what-you-need">What you need</h2>
 <ul>
 <li>A portal account with the <strong>company administrator</strong> role, for a company with a Development license. You then see the <strong>Development</strong> menu in the portal.</li>
-<li>An <strong>API key</strong> and the <strong>Watcher package file</strong> (<code>.tgz</code>). You get both from us, see <a href="../Troubleshooting/5-need-support/">Need support?</a>.</li>
+<li>An <strong>API key</strong> and the <strong>Watcher package</strong> (a <code>.unitypackage</code> file). You get both from us, see <a href="../Troubleshooting/5-need-support/">Need support?</a>.</li>
 <li><strong>Unity 6</strong> with Android Build Support. We use Unity 6.3.</li>
-<li>A standalone Android headset, such as a Meta Quest or PICO, in <strong>Developer Mode</strong>.</li>
+<li>A headset from us, or your own standalone Android headset such as a Meta Quest or PICO. It has to be in <strong>Developer Mode</strong>.</li>
 <li>The headset and the box or computer on the <strong>same network</strong>, with internet.</li>
 </ul>
 <p>We use the Watcher with Unity's <strong>Built-in Render Pipeline</strong>. We haven't tested it with URP or HDRP. If your app uses one of those, check the live view early in your project.</p>
@@ -1716,7 +1717,7 @@
 <ol>
 <li><a href="2-creating-your-app/">Create your app and modules in the portal</a></li>
 <li><a href="3-setting-up-unity/">Set up your Unity project</a></li>
-<li><a href="4-registering-a-headset/">Install your app and register a headset</a></li>
+<li><a href="4-registering-a-headset/">Install your app on a headset</a></li>
 <li><a href="5-using-student-data/">Get the student, language and modules</a></li>
 <li><a href="6-sending-results/">Send results</a></li>
 <li><a href="7-watching-live/">Watch the headset live</a></li>

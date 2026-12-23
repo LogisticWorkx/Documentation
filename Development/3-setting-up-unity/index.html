@@ -1417,7 +1417,7 @@
   <span class="md-ellipsis">
     
   
-    4. Registering a headset
+    4. Installing your app
   
 
     
@@ -1729,10 +1729,9 @@
 <hr />
 <h2 id="install-the-watcher-package">Install the Watcher package</h2>
 <ol>
-<li>Save the <code>.tgz</code> file in a fixed place, for example in a folder inside your Unity project. Unity keeps using the file, so don't delete it.</li>
-<li>In Unity, open <strong>Window → Package Manager</strong> (in newer versions: <strong>Window → Package Management → Package Manager</strong>).</li>
-<li>Click the <strong>+</strong> button and choose <strong>Install package from tarball</strong>.</li>
-<li>Select the <code>.tgz</code> file.</li>
+<li>Open your project in Unity.</li>
+<li>Go to <strong>Assets → Import Package → Custom Package</strong> and select the <code>.unitypackage</code> file you received from us. You can also drag the file into the <strong>Project</strong> window.</li>
+<li>Leave everything selected and click <strong>Import</strong>.</li>
 <li>Import the TextMesh Pro essentials with <strong>Window → TextMeshPro → Import TMP Essential Resources</strong>. Without them, the texts on the registration screen are missing.</li>
 </ol>
 <p>You now have a <strong>TrainingWorkx</strong> menu in Unity.</p>
@@ -1753,14 +1752,14 @@
 <h3 id="camera">Camera</h3>
 <p>The Watcher streams the main camera. Make sure your VR camera has the tag <strong>MainCamera</strong>, and that no other active camera has it.</p>
 <h3 id="hands">Hands</h3>
-<p>The student or trainer registers the headset by touching buttons in VR. These buttons only react to objects with the tag <strong>PlayerHands</strong>:</p>
+<p>You only need this if you <a href="../4-registering-a-headset/#register-your-own-headset">register your own headsets</a>. That is done by touching buttons in VR. These buttons only react to objects with the tag <strong>PlayerHands</strong>:</p>
 <ol>
 <li>Add a tag named exactly <code>PlayerHands</code> under <strong>Edit → Project Settings → Tags and Layers</strong>.</li>
 <li>Give both hands or controllers an object with this tag, a small <strong>Collider</strong> and a <strong>Rigidbody</strong> with <strong>Is Kinematic</strong> turned on.</li>
 <li>Make sure the layer of the hands can collide with the <strong>UI</strong> layer. The buttons are on that layer.</li>
 </ol>
 <h3 id="registration-screen">Registration screen</h3>
-<p>Turn on <strong>TrainingWorkx → Watcher → Advanced → Auto-Show Setup on Unregistered Devices</strong>. An unregistered headset then shows the registration screen when your app starts. If you leave it off, the screen only opens when someone selects the headset in the Watcher.</p>
+<p>This is also only for your own headsets. Turn on <strong>TrainingWorkx → Watcher → Advanced → Auto-Show Setup on Unregistered Devices</strong>. An unregistered headset then shows the registration screen when your app starts. If you leave it off, the screen only opens when someone selects the headset in the Watcher.</p>
 <h3 id="player-settings">Player settings</h3>
 <p>Under <strong>Edit → Project Settings → Player → Android</strong>:</p>
 <ul>
@@ -1803,7 +1802,7 @@
           <a class="tw-pager__link tw-pager__link--next" href="../4-registering-a-headset/">
             <span>
               <span class="tw-pager__label">Next article</span>
-              <span class="tw-pager__title">Registering a headset</span>
+              <span class="tw-pager__title">Installing your app</span>
             </span>
             <span class="tw-icon tw-icon--arrow-right" aria-hidden="true"></span>
           </a>

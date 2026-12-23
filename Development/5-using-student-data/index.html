@@ -1287,7 +1287,7 @@
   <span class="md-ellipsis">
     
   
-    4. Registering a headset
+    4. Installing your app
   
 
     
@@ -1684,6 +1684,7 @@ public class StudentData : MonoBehaviour
 <li><code>Language</code> is the English name of the language set for the student, such as <code>Dutch</code> or <code>English</code>. Without a student it's <code>Dutch</code>.</li>
 <li><code>Modules</code> has all modules of the student, including those of other apps. Use <code>HasModule</code> with your own module codes.</li>
 <li><code>Highscore</code> only means something when <code>HasPlayed</code> is true.</li>
+<li><code>Highscore</code>, <code>SilverLimit</code> and <code>GoldLimit</code> are percentages or points, depending on the <a href="../2-creating-your-app/#score-types">score type</a> of the module. A module that is practice only has no score, so don't use them there.</li>
 <li>The app isn't told when someone chooses another student in the portal. Call <code>Refresh</code> each time the student returns to your lobby.</li>
 </ul>
 <hr />
@@ -1747,7 +1748,7 @@ public class StudentSwitcher : MonoBehaviour
             <span class="tw-icon tw-icon--arrow-left" aria-hidden="true"></span>
             <span>
               <span class="tw-pager__label">Previous article</span>
-              <span class="tw-pager__title">Registering a headset</span>
+              <span class="tw-pager__title">Installing your app</span>
             </span>
           </a>
         

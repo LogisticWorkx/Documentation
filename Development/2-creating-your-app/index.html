@@ -1303,6 +1303,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Your modules">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#score-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Score types
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1378,7 +1395,7 @@
   <span class="md-ellipsis">
     
   
-    4. Registering a headset
+    4. Installing your app
   
 
     
@@ -1585,6 +1602,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Your modules">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#score-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Score types
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1647,34 +1681,90 @@
 
 
 <h1 id="creating-your-app-in-the-portal">Creating your app in the portal</h1>
-<p>Your app and its modules have to be in the portal before you can connect your Unity project.</p>
+<p>Your app and its modules have to be in the portal before you can connect your app.</p>
 <hr />
 <h2 id="your-app">Your app</h2>
 <ol>
 <li>Log in to the portal and go to <strong>Development → My apps</strong>.</li>
-<li>Click <strong>New app</strong>.</li>
-<li>Enter a <strong>Name</strong> and <strong>Description</strong>.</li>
-<li>Choose the <strong>Watcher version</strong> that belongs to the package file you received. If you're not sure which one that is, ask us.</li>
+<li>
+<p>Click <strong>New app</strong>.</p>
+<p><img alt="The My apps page, with the Development menu open" src="../../assets/development/my-apps.png" /></p>
+</li>
+<li>
+<p>Enter a <strong>Name</strong> and <strong>Description</strong>.</p>
+</li>
+<li>Choose the <strong>Watcher version</strong> that belongs to the Watcher package you received. If you're not sure which one that is, ask us.</li>
 <li>Optionally add an <strong>Image link</strong>, <strong>Features</strong> and translations. The image has to be on your own website, with a link that starts with <code>https://</code>.</li>
-<li>Save the app.</li>
+<li>Click <strong>Create</strong>.</li>
 </ol>
-<p>The portal creates an <strong>App code</strong> for your app. You need it in Unity.</p>
+<p><img alt="The form for a new app" src="../../assets/development/new-app.png" /></p>
+<p>The portal creates an <strong>App code</strong> for your app. You need it to connect your app.</p>
 <hr />
 <h2 id="your-modules">Your modules</h2>
 <p>A module is one training in your app. Results are always saved for a module.</p>
 <ol>
-<li>Go to <strong>Development → My modules</strong> and click <strong>New module</strong>.</li>
-<li>Enter a <strong>Name</strong> and choose the <strong>App</strong> it belongs to.</li>
-<li>Set the <strong>Score for silver</strong> and <strong>Score for gold</strong>, from 1 to 100.</li>
-<li>Save the module.</li>
+<li>
+<p>Go to <strong>Development → My modules</strong> and click <strong>New module</strong>.</p>
+<p><img alt="The My modules page, with the Development menu open" src="../../assets/development/my-modules.png" /></p>
+</li>
+<li>
+<p>Enter a <strong>Name</strong> and choose the <strong>App</strong> it belongs to.</p>
+</li>
+<li>Choose the <strong>Score type</strong>, see below.</li>
+<li>Set the <strong>Score for silver</strong> and <strong>Score for gold</strong>. A module that is practice only doesn't have these.</li>
+<li>Click <strong>Create</strong>.</li>
 </ol>
+<p><img alt="The form for a new module" src="../../assets/development/new-module.png" /></p>
 <p>Each module gets its own <strong>Module code</strong>, which never changes. You use it in your app to send results.</p>
+<h3 id="score-types">Score types</h3>
+<p>The score type decides which score your app sends, and how the portal shows it:</p>
+<table>
+<thead>
+<tr>
+<th>Score type</th>
+<th>Use it for</th>
+<th>Score</th>
+<th>Silver and gold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Percentage</strong></td>
+<td>An exam in which students do the right steps</td>
+<td>0 to 100%</td>
+<td>From 1 to 100</td>
+</tr>
+<tr>
+<td><strong>Points</strong></td>
+<td>A game or exam in which students collect points</td>
+<td>Points, without a maximum</td>
+<td>In points, from 1</td>
+</tr>
+<tr>
+<td><strong>Multiple choice</strong></td>
+<td>A test with questions that are right or wrong</td>
+<td>0 to 100%</td>
+<td>From 1 to 100</td>
+</tr>
+<tr>
+<td><strong>Practice only</strong></td>
+<td>A module without an exam</td>
+<td>None</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<p>Students can also practice modules of the first three types, without a score.</p>
+<p>Choose the type before students use the module. You can change it later, but scores that were already saved aren't converted: 80% becomes 80 points. Did you set your own silver and gold limits in the module settings of your company? Change those as well.</p>
+<p>What your app has to send for each type is explained in <a href="../6-sending-results/#what-to-send-for-each-score-type">Sending results</a>.</p>
 <hr />
 <h2 id="give-students-the-module">Give students the module</h2>
 <p>Students can only save results for modules they have. Open <strong>View modules</strong> for a student, click <strong>Manage modules</strong> and add your module. Students who have all modules get new ones automatically.</p>
+<p><img alt="Choosing the modules of a student" src="../../assets/development/manage-modules.png" /></p>
 <hr />
 <h2 id="your-api-key">Your API key</h2>
-<p>Your app uses an API key to connect. You find it in the portal under <strong>Development → API key</strong>, where you can show and copy it. One key works for all your apps, but every app also has its own app code.</p>
+<p>Your app uses an API key to connect. You find it in the portal under <strong>Development → API key</strong>, where you can show it (3) and copy it (4). One key works for all your apps, but every app also has its own app code.</p>
+<p><img alt="The API key page, with the Development menu open" src="../../assets/development/api-key.png" /></p>
 <p>We create the key for you. Do you need a new one, for example because someone else has seen it? Please contact us.</p>
 <p><strong>Keep the key secret.</strong> It gives access to the headsets, students and results of your company:</p>
 <ul>
