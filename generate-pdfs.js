@@ -30,6 +30,12 @@ function getHtmlFiles(dir, fileList = [])
     return fileList;
 }
 
+// Hidden pages don't get a PDF, see hooks/hidden_pages.py
+function isHidden(htmlPath)
+{
+    return fs.readFileSync(htmlPath, "utf8").includes('<meta name="robots" content="noindex">');
+}
+
 function getRouteAndSlug(htmlPath)
 {
     const relative = path.relative(siteDir, path.dirname(htmlPath));
@@ -81,6 +87,7 @@ async function writeFileWithRetry(file, data, attempts = 5)
 
     const allHtmlFiles = getHtmlFiles(siteDir);
     const pages = allHtmlFiles
+        .filter(htmlPath => !isHidden(htmlPath))
         .map(getRouteAndSlug)
         .filter(Boolean);
 

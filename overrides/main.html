@@ -12,6 +12,14 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
 {% endblock %}
 
+{#- Keeps hidden pages (hidden: true at the top of the page) out of search engines, see hooks/hidden_pages.py -#}
+{% block extrahead %}
+  {{- super() }}
+  {%- if page and page.meta and page.meta.hidden %}
+    <meta name="robots" content="noindex">
+  {%- endif %}
+{%- endblock %}
+
 {#-
   Search only the pages of this language. Every language except the default one is in a folder named after it
   (/nl/, /de/, /fr/) with its own search index, see hooks/search_per_language.py. Material loads the index and

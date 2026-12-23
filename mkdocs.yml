@@ -143,6 +143,12 @@ hooks:
   - hooks/copy_once.py
   # Search only finds pages in the language you're reading. See hooks/search_per_language.py.
   - hooks/search_per_language.py
+  # Pages you can only open with the direct link, like the guide for customers with their own apps.
+  # See hooks/hidden_pages.py.
+  - hooks/hidden_pages.py
+
+not_in_nav: |
+  Development/
 
 extra_css:
   - css/extra.css
