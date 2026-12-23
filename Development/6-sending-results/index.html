@@ -1796,7 +1796,7 @@ public class ResultSender : MonoBehaviour
             moduleUniqueId = moduleCode,
             isExam = isExam,
             durationSeconds = Mathf.RoundToInt(Time.realtimeSinceStartup - startTime),
-            language = &quot;English&quot;,
+            language = &quot;English&quot;,                   // the language the student trained in
             actions = new List&lt;DemoActionTransfer&gt;(),
             feedback = new List&lt;string&gt;()
         };
@@ -1820,7 +1820,7 @@ public class ResultSender : MonoBehaviour
 <td><strong>Percentage</strong></td>
 <td><code>true</code></td>
 <td><code>scorePercentage</code>, from 0 to 100</td>
-<td>From 55%, unless your company has its own limit</td>
+<td>From 55%, or from the gold limit if your company set its own for the module</td>
 </tr>
 <tr>
 <td><strong>Points</strong></td>
@@ -1832,7 +1832,7 @@ public class ResultSender : MonoBehaviour
 <td><strong>Multiple choice</strong></td>
 <td><code>true</code></td>
 <td><code>scorePercentage</code>, from 0 to 100</td>
-<td>From 55%, unless your company has its own limit</td>
+<td>From 55%, or from the gold limit if your company set its own for the module</td>
 </tr>
 <tr>
 <td><strong>Practice only</strong></td>
@@ -1928,6 +1928,7 @@ public class ResultSender : MonoBehaviour
 <hr />
 <h2 id="checking-that-it-worked">Checking that it worked</h2>
 <p><code>BackendService.OnDemoResultSubmitted</code> tells you if our server <strong>received</strong> the result. It doesn't tell you if the result was <strong>saved</strong>: it also reports success when, for example, the module code is wrong. While you're developing, always check in the portal that the result is there.</p>
+<p>Don't send a result again yourself when sending fails. The package keeps it and does that for you.</p>
 <hr />
 <h2 id="without-internet">Without internet</h2>
 <p>The Watcher package handles this for you:</p>
