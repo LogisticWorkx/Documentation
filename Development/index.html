@@ -1,0 +1,2097 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/icon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>Connecting your own VR app - Training Workx Help Center</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
+
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    <meta name="robots" content="noindex">
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#connecting-your-own-vr-app" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+
+  
+
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <a href=".." title="Training Workx Help Center" class="md-header__button md-logo" aria-label="Training Workx Help Center" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <a href=".." class="tw-header-label">Help Center</a>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Training Workx Help Center
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Connecting your own VR app
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Training Workx Help Center" class="md-nav__button md-logo" aria-label="Training Workx Help Center" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Training Workx Help Center
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Using your box
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Using your box
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UsingYourBox/1-whats-in-the-box/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Whats in the box?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UsingYourBox/2-starting-the-box/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Starting the box
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UsingYourBox/3-how-to-use-vr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Using the VR headset
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UsingYourBox/4-guardian-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Setting up the guardian
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UsingYourBox/5-turning-off-the-box/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Turning off the box
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UsingYourBox/6-updating-your-box/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Updating your box
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training in VR
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Training in VR
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingInVR/1-selecting-modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Selecting modules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingInVR/2-playing-a-module/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Playing a module
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingInVR/3-using-the-spectator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Using the spectator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingInVR/4-switching-students/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Switching students
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingInVR/5-changing-language/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Changing languages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training Portal
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Training Portal
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingPortal/1-setting-up-students/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Setting up students
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingPortal/2-setting-up-classes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Setting up classes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingPortal/3-viewing-results/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Viewing results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TrainingPortal/4-using-training-programs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Using training programs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation without box
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Installation without box
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../InstallationWithoutBox/1-installing-the-launcher/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Installing the Launcher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../InstallationWithoutBox/2-adding-your-own-devices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Adding your own devices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../InstallationWithoutBox/3-updating-your-headset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Updating your own headset
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Troubleshooting
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Troubleshooting/1-resetting-the-play-area/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Resetting play area
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Troubleshooting/2-restarting-your-headset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Restarting your headset
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Troubleshooting/3-no-wifi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. No WiFi connection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Troubleshooting/4-controllers-not-working/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Controllers not working
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Troubleshooting/5-need-support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Need support?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-fits-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How it fits together
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-create-your-app-and-modules-in-the-portal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Create your app and modules in the portal
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Create your app and modules in the portal">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#your-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your app
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#your-modules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your modules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#give-students-the-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Give students the module
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-your-api-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Your API key
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-install-the-watcher-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Install the Watcher package
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-enter-your-api-key-and-app-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Enter your API key and app code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-prepare-your-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Prepare your project
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Prepare your project">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#camera" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Camera
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#registration-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registration screen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#player-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-register-a-headset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Register a headset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-get-the-student-language-and-modules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Get the student, language and modules
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Get the student, language and modules">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#switching-students-in-your-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Switching students in your app
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-send-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Send results
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Send results">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#exam-or-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exam or practice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#checking-that-it-worked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Checking that it worked
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-without-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Without internet
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-watch-the-headset-live" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Watch the headset live
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-build-and-install-your-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Build and install your app
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-update-the-watcher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Update the Watcher
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#when-your-license-ends" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When your license ends
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questions?
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content" data-md-component="content">
+    
+
+    <article class="md-content__inner md-typeset">
+      
+        
+
+
+
+<h1 id="connecting-your-own-vr-app">Connecting your own VR app</h1>
+<p>This guide is for Unity developers who make their own VR app and want to use it with the Training Workx portal, Launcher and Watcher. You will connect your app, show it live on the box and send training results to the portal.</p>
+<hr />
+<h2 id="how-it-fits-together">How it fits together</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Portal</strong></td>
+<td>You manage your apps, modules, students and headsets here, and see the results.</td>
+</tr>
+<tr>
+<td><strong>Your app</strong></td>
+<td>Runs on the VR headset. You build it, install it and update it yourself.</td>
+</tr>
+<tr>
+<td><strong>Watcher package</strong></td>
+<td>A Unity package in your app. It registers the headset, gets the current student, sends results and streams the view of the headset.</td>
+</tr>
+<tr>
+<td><strong>Watcher</strong></td>
+<td>The program on the box or computer that shows what the student sees.</td>
+</tr>
+<tr>
+<td><strong>Launcher</strong></td>
+<td>Shows your app on the box or computer, and installs and starts the Watcher for it.</td>
+</tr>
+</tbody>
+</table>
+<p>The Launcher never installs your app on the headset. You do that yourself.</p>
+<hr />
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>A portal account with the <strong>company administrator</strong> role, for a company with a Development license. You then see the <strong>Development</strong> menu in the portal.</li>
+<li>An <strong>API key</strong> and the <strong>Watcher package file</strong> (<code>.tgz</code>). You get both from us, see <a href="../Troubleshooting/5-need-support/">Need support?</a>.</li>
+<li><strong>Unity 6</strong> with Android Build Support. We use Unity 6.3.</li>
+<li>A standalone Android headset, such as a Meta Quest or PICO, in <strong>Developer Mode</strong>.</li>
+<li>The headset and the box or computer on the <strong>same network</strong>, with internet.</li>
+</ul>
+<p>We use the Watcher with Unity's <strong>Built-in Render Pipeline</strong>. We haven't tested it with URP or HDRP. If your app uses one of those, check the live view early in your project.</p>
+<hr />
+<h2 id="1-create-your-app-and-modules-in-the-portal">1. Create your app and modules in the portal</h2>
+<h3 id="your-app">Your app</h3>
+<ol>
+<li>Log in to the portal and go to <strong>Development → My apps</strong>.</li>
+<li>Click <strong>New app</strong>.</li>
+<li>Enter a <strong>Name</strong> and <strong>Description</strong>.</li>
+<li>Choose the <strong>Watcher version</strong> that belongs to the package file you received. If you're not sure which one that is, ask us.</li>
+<li>Optionally add an <strong>Image link</strong>, <strong>Features</strong> and translations. The image has to be on your own website, with a link that starts with <code>https://</code>.</li>
+<li>Save the app.</li>
+</ol>
+<p>The portal creates an <strong>App code</strong> for your app. You need it in Unity.</p>
+<h3 id="your-modules">Your modules</h3>
+<p>A module is one training in your app. Results are always saved for a module.</p>
+<ol>
+<li>Go to <strong>Development → My modules</strong> and click <strong>New module</strong>.</li>
+<li>Enter a <strong>Name</strong> and choose the <strong>App</strong> it belongs to.</li>
+<li>Set the <strong>Score for silver</strong> and <strong>Score for gold</strong>, from 1 to 100.</li>
+<li>Save the module.</li>
+</ol>
+<p>Each module gets its own <strong>Module code</strong>, which never changes. You use it in your app to send results.</p>
+<h3 id="give-students-the-module">Give students the module</h3>
+<p>Students can only save results for modules they have. Open <strong>View modules</strong> for a student, click <strong>Manage modules</strong> and add your module. Students who have all modules get new ones automatically.</p>
+<hr />
+<h2 id="2-your-api-key">2. Your API key</h2>
+<p>Your app uses an API key to connect. You find it in the portal under <strong>Development → API key</strong>, where you can show and copy it. One key works for all your apps, but every app also has its own app code.</p>
+<p>We create the key for you. Do you need a new one, for example because someone else has seen it? Please contact us.</p>
+<p><strong>Keep the key secret.</strong> It gives access to the headsets, students and results of your company:</p>
+<ul>
+<li>Don't put it in your code, and don't send it by e-mail or chat.</li>
+<li>Don't add the key file that Unity makes (step 4) to a public repository. The key in it is only scrambled, not safely locked away.</li>
+</ul>
+<hr />
+<h2 id="3-install-the-watcher-package">3. Install the Watcher package</h2>
+<ol>
+<li>Save the <code>.tgz</code> file in a fixed place, for example in a folder inside your Unity project. Unity keeps using the file, so don't delete it.</li>
+<li>In Unity, open <strong>Window → Package Manager</strong> (in newer versions: <strong>Window → Package Management → Package Manager</strong>).</li>
+<li>Click the <strong>+</strong> button and choose <strong>Install package from tarball</strong>.</li>
+<li>Select the <code>.tgz</code> file.</li>
+<li>Import the TextMesh Pro essentials with <strong>Window → TextMeshPro → Import TMP Essential Resources</strong>. Without them, the texts on the registration screen are missing.</li>
+</ol>
+<p>You now have a <strong>TrainingWorkx</strong> menu in Unity.</p>
+<hr />
+<h2 id="4-enter-your-api-key-and-app-code">4. Enter your API key and app code</h2>
+<ol>
+<li>Switch your project to <strong>Android</strong> in the build settings.</li>
+<li>Go to <strong>TrainingWorkx → Watcher → Advanced → API Key Setup</strong>.</li>
+<li>Paste your key in <strong>API Key</strong>.</li>
+<li>Paste your <strong>App code</strong> from the portal in <strong>Application ID</strong>.</li>
+<li>Click <strong>Setup API Key</strong>.</li>
+</ol>
+<p>Unity checks both with our server and then creates the file <code>Assets/Resources/watcher_api.bytes</code>. Until that file exists, you can't enter Play mode.</p>
+<p>Did you get a new key? Do these steps again, build your app again and install it on all your headsets.</p>
+<hr />
+<h2 id="5-prepare-your-project">5. Prepare your project</h2>
+<p>You don't have to add anything from the package to your scenes. The Watcher starts by itself with your app and stays active when you change scenes. Your project does need the following:</p>
+<h3 id="camera">Camera</h3>
+<p>The Watcher streams the main camera. Make sure your VR camera has the tag <strong>MainCamera</strong>, and that no other active camera has it.</p>
+<h3 id="hands">Hands</h3>
+<p>The student or trainer registers the headset by touching buttons in VR. These buttons only react to objects with the tag <strong>PlayerHands</strong>:</p>
+<ol>
+<li>Add a tag named exactly <code>PlayerHands</code> under <strong>Edit → Project Settings → Tags and Layers</strong>.</li>
+<li>Give both hands or controllers an object with this tag, a small <strong>Collider</strong> and a <strong>Rigidbody</strong> with <strong>Is Kinematic</strong> turned on.</li>
+<li>Make sure the layer of the hands can collide with the <strong>UI</strong> layer. The buttons are on that layer.</li>
+</ol>
+<h3 id="registration-screen">Registration screen</h3>
+<p>Turn on <strong>TrainingWorkx → Watcher → Advanced → Auto-Show Setup on Unregistered Devices</strong>. An unregistered headset then shows the registration screen when your app starts. If you leave it off, the screen only opens when someone selects the headset in the Watcher.</p>
+<h3 id="player-settings">Player settings</h3>
+<p>Under <strong>Edit → Project Settings → Player → Android</strong>:</p>
+<ul>
+<li>Fill in a <strong>Version</strong>. The portal shows which version is on each headset, and refuses an app without one.</li>
+<li>Set <strong>Internet Access</strong> to <strong>Require</strong>.</li>
+<li>Set <strong>Write Permission</strong> to <strong>External (SDCard)</strong>. The headset saves its registration in its Documents folder, so it's still there after you reinstall your app.</li>
+<li>Use <strong>IL2CPP</strong> as scripting backend and <strong>ARM64</strong> as target architecture.</li>
+</ul>
+<p>Because of the package, Unity also adds the Android permissions for the camera, microphone and Bluetooth to your app, so the headset may ask for them. The live view doesn't need them.</p>
+<hr />
+<h2 id="6-register-a-headset">6. Register a headset</h2>
+<ol>
+<li>In the portal, go to <strong>Training → Devices</strong> and click <strong>Register own device</strong> to add the headset.</li>
+<li>Install and start your app on the headset.</li>
+<li>Choose the name of the headset on the registration screen and confirm.</li>
+</ol>
+<p>After you close the registration screen, the current scene is loaded again. Your other apps on the same headset use the same registration.</p>
+<hr />
+<h2 id="7-get-the-student-language-and-modules">7. Get the student, language and modules</h2>
+<p>Put this script on an object in your lobby or menu:</p>
+<pre><code class="language-csharp">using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class StudentData : MonoBehaviour
+{
+    [Serializable]
+    public class ModuleInfo
+    {
+        public string Key;          // the module code from the portal
+        public bool HasPlayed;
+        public float Highscore;
+        public float SilverLimit;
+        public float GoldLimit;
+    }
+
+    [Serializable]
+    private class ModuleList
+    {
+        public List&lt;ModuleInfo&gt; Modules;
+    }
+
+    public string StudentNumber { get; private set; } = &quot;&quot;;
+    public string Language { get; private set; } = &quot;&quot;;
+    public List&lt;ModuleInfo&gt; Modules { get; private set; } = new List&lt;ModuleInfo&gt;();
+
+    private void OnEnable()
+    {
+        BackendService.OnDeviceUserDataReceived += HandleUserData;
+
+        // The Watcher asks for the data when the app starts. Ask again in scenes that open later.
+        if (BackendService.SerialRecoveryComplete &amp;&amp; !BackendService.SerialVerificationInProgress)
+            Refresh();
+    }
+
+    private void OnDisable()
+    {
+        BackendService.OnDeviceUserDataReceived -= HandleUserData;
+    }
+
+    // Call this when you want to know the current student and modules, for example when your lobby opens
+    public void Refresh()
+    {
+        BackendService.RequestDeviceUserData(DeviceIdentity.Serial, Application.version);
+    }
+
+    public bool HasModule(string moduleCode)
+    {
+        return Modules.Exists(module =&gt; module.Key == moduleCode);
+    }
+
+    private void HandleUserData(BackendService.SpectatorGetConnectIdResponse response)
+    {
+        // No answer: there is no internet. Use the data of the last time the headset was online.
+        if (response == null &amp;&amp; OfflineCacheManager.Singleton != null)
+            response = OfflineCacheManager.Singleton.GetStoredUserInformation();
+
+        if (response == null || !response.isSuccess || response.responseData == null)
+        {
+            Debug.LogWarning(&quot;No student data: &quot; + (response != null ? response.foutmelding : &quot;no connection&quot;));
+            return;
+        }
+
+        StudentNumber = response.responseData.currentUser;   // &quot;Anonymous&quot; when no student is selected
+        Language = response.responseData.language;           // for example &quot;Dutch&quot; or &quot;English&quot;
+
+        ModuleList list = JsonUtility.FromJson&lt;ModuleList&gt;(response.responseData.modulesString);
+        Modules = list != null &amp;&amp; list.Modules != null ? list.Modules : new List&lt;ModuleInfo&gt;();
+    }
+}
+</code></pre>
+<p>What to know about it:</p>
+<ul>
+<li><code>StudentNumber</code> is the staff number of the student. It's <code>Anonymous</code> when no student is selected for the headset.</li>
+<li><code>Language</code> is the English name of the language set for the student, such as <code>Dutch</code> or <code>English</code>. Without a student it's <code>Dutch</code>.</li>
+<li><code>Modules</code> has all modules of the student, including those of other apps. Use <code>HasModule</code> with your own module codes.</li>
+<li><code>Highscore</code> only means something when <code>HasPlayed</code> is true.</li>
+<li>The app isn't told when someone chooses another student in the portal. Call <code>Refresh</code> each time the student returns to your lobby.</li>
+</ul>
+<h3 id="switching-students-in-your-app">Switching students in your app</h3>
+<p>If the headset is linked to a class, you can let students choose their own name:</p>
+<pre><code class="language-csharp">using System.Collections.Generic;
+using UnityEngine;
+
+public class StudentSwitcher : MonoBehaviour
+{
+    [SerializeField] private StudentData studentData;
+
+    public void LoadStudents()
+    {
+        BackendService.RequestPossibleUsers(DeviceIdentity.Serial, response =&gt;
+        {
+            if (response == null || !response.isSuccess)
+            {
+                Debug.LogWarning(&quot;This headset can't switch students right now.&quot;);
+                return;
+            }
+
+            List&lt;string&gt; studentNumbers = response.responseData;
+            // Show these in your own menu, and call SelectStudent with the chosen one
+        });
+    }
+
+    public void SelectStudent(string studentNumber)
+    {
+        BackendService.PostUserChange(DeviceIdentity.Serial, studentNumber, response =&gt;
+        {
+            if (response != null &amp;&amp; response.isSuccess)
+                studentData.Refresh();   // get the modules and language of the new student
+        });
+    }
+}
+</code></pre>
+<p><code>RequestPossibleUsers</code> fails when the headset isn't linked to a class. For more information, see <a href="../TrainingPortal/1-setting-up-students/">Setting up students</a>.</p>
+<hr />
+<h2 id="8-send-results">8. Send results</h2>
+<p>Send one result each time a student finishes a module:</p>
+<pre><code class="language-csharp">using System.Collections.Generic;
+using UnityEngine;
+using static BackendService;
+
+public class ResultSender : MonoBehaviour
+{
+    [SerializeField] private string moduleCode;     // copy it from My modules in the portal
+
+    private float startTime;
+
+    private void Start()
+    {
+        startTime = Time.realtimeSinceStartup;
+    }
+
+    // An exam with a score from 0 to 100
+    public void SendExam(int scorePercentage)
+    {
+        var result = CreateResult(true);
+        result.scorePercentage = Mathf.Clamp(scorePercentage, 0, 100);
+
+        // The steps of the module, shown with the result in the portal
+        result.actions.Add(new DemoActionTransfer
+        {
+            Text = &quot;Veiligheidsbril opgezet&quot;,
+            TextEnglish = &quot;Put on safety glasses&quot;,
+            WasDone = true,
+            CorrectOrderIndex = 0
+        });
+        result.actions.Add(new DemoActionTransfer
+        {
+            Text = &quot;Machine uitgeschakeld&quot;,
+            TextEnglish = &quot;Switched off the machine&quot;,
+            WasDone = false,                        // skipped
+            CorrectOrderIndex = 1
+        });
+        result.feedback.Add(&quot;Remember to switch off the machine first.&quot;);
+
+        BackendService.PostDemoResult(result);
+    }
+
+    // Practice: no score, and only saved from 30 seconds
+    public void SendPractice()
+    {
+        BackendService.PostDemoResult(CreateResult(false));
+    }
+
+    private TransferDemoResultInputData CreateResult(bool isExam)
+    {
+        return new TransferDemoResultInputData
+        {
+            apiKey = BackendService.API_KEY,
+            deviceSerialNumber = DeviceIdentity.Serial,
+            moduleUniqueId = moduleCode,
+            isExam = isExam,
+            durationSeconds = Mathf.RoundToInt(Time.realtimeSinceStartup - startTime),
+            language = &quot;English&quot;,
+            actions = new List&lt;DemoActionTransfer&gt;(),
+            feedback = new List&lt;string&gt;()
+        };
+    }
+}
+</code></pre>
+<p>Always fill in <code>apiKey</code> and <code>deviceSerialNumber</code>, as in the example. The package doesn't do that for you.</p>
+<h3 id="exam-or-practice">Exam or practice</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Exam (<code>isExam = true</code>)</th>
+<th>Practice (<code>isExam = false</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Score</strong></td>
+<td><code>scorePercentage</code>, from 0 to 100</td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>Passed</strong></td>
+<td>From 55%, unless your company has its own limit</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><strong>Shortest duration</strong></td>
+<td>None</td>
+<td>30 seconds, shorter ones aren't saved</td>
+</tr>
+</tbody>
+</table>
+<h3 id="steps">Steps</h3>
+<p>Each item in <code>actions</code> is a step of the module. <code>Text</code> is the Dutch text and <code>TextEnglish</code> the English one; fill in both.</p>
+<table>
+<thead>
+<tr>
+<th>In an exam</th>
+<th>Shown as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WasDone = true</code></td>
+<td>Done</td>
+</tr>
+<tr>
+<td><code>WasDone = true</code> and <code>IsWrongOrder = true</code></td>
+<td>Done in the wrong order</td>
+</tr>
+<tr>
+<td><code>WasDone = false</code></td>
+<td>Skipped</td>
+</tr>
+<tr>
+<td><code>IsExtraFeedback = true</code></td>
+<td>Extra feedback</td>
+</tr>
+</tbody>
+</table>
+<p><code>CorrectOrderIndex</code> is the place of the step in the right order. In practice results, use <code>IsCorrect</code> to show that a step was done, and <code>Duration</code> for how long it took.</p>
+<p>The texts in <code>feedback</code> are put behind each other without a space or new line, so add those yourself if you send more than one.</p>
+<h3 id="checking-that-it-worked">Checking that it worked</h3>
+<p><code>BackendService.OnDemoResultSubmitted</code> tells you if our server <strong>received</strong> the result. It doesn't tell you if the result was <strong>saved</strong>: it also reports success when, for example, the module code is wrong. While you're developing, always check in the portal that the result is there.</p>
+<hr />
+<h2 id="9-without-internet">9. Without internet</h2>
+<p>The Watcher package handles this for you:</p>
+<ul>
+<li><strong>Results</strong> that can't be sent are kept on the headset, up to 200. They're sent the next time your app <strong>starts</strong> with internet. The portal shows the time they were sent, not the time of the training.</li>
+<li><strong>Student data</strong> from the last time online is kept as well. The script in step 7 uses it when there's no connection.</li>
+</ul>
+<p>A headset has to be registered with internet. The live view works over the local network.</p>
+<hr />
+<h2 id="10-watch-the-headset-live">10. Watch the headset live</h2>
+<ol>
+<li>Start your app on the headset.</li>
+<li>Open the <strong>Launcher</strong> on the box or computer and find your app.</li>
+<li>Install the Watcher if the Launcher asks for it, and start it.</li>
+<li>Select the headset and confirm.</li>
+</ol>
+<p>The headset only streams while someone is watching it. You can change the quality in the settings of the Watcher.</p>
+<p>The other controls in the Watcher, such as starting modules, skipping steps and changing the language, are made for our own training software. They don't work with your app, and you can't add your own.</p>
+<hr />
+<h2 id="11-build-and-install-your-app">11. Build and install your app</h2>
+<ol>
+<li>Build your app as an <strong>APK</strong> in Unity.</li>
+<li>Connect the headset with a USB-C cable and allow USB debugging in the headset.</li>
+<li>Install the APK, for example with <strong>Build And Run</strong> in Unity or with <code>adb</code>:</li>
+</ol>
+<pre><code>adb install -r YourApp.apk
+</code></pre>
+<p>To update your app, raise the <strong>Version</strong>, build it again and install it the same way on every headset. Use the same package name and signing key each time, otherwise the headset refuses the update.</p>
+<hr />
+<h2 id="12-update-the-watcher">12. Update the Watcher</h2>
+<p>The package in your app and the Watcher on the box have to match. When we send you a new package file:</p>
+<ol>
+<li>Install the new file in Unity, as in step 3.</li>
+<li>Build your app and install it on your headsets.</li>
+<li>In the portal, open your app under <strong>Development → My apps</strong>, choose the matching <strong>Watcher version</strong> and save.</li>
+<li>Install the new Watcher from the Launcher on each box or computer.</li>
+</ol>
+<p><strong>Newer version available</strong> in the portal means there is a newer Watcher. You don't have to update straight away.</p>
+<hr />
+<h2 id="checklist">Checklist</h2>
+<p>Before you start using your app, check that:</p>
+<ul>
+<li>The registration screen opens on a new headset, and you can press its buttons.</li>
+<li>The headset has the right name in the Watcher, and you see the live view.</li>
+<li>Your app shows the right student, language and modules.</li>
+<li>An exam result and a practice result of more than 30 seconds appear in the portal, with the right student, score and steps.</li>
+<li>A result you made without internet appears after you connect and restart the app.</li>
+<li>Your API key isn't in your code or in a public repository.</li>
+</ul>
+<hr />
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>"Invalid API key or Application ID"</strong></td>
+<td>Copy both again from the portal, without spaces. The application ID is the <strong>App code</strong>, not a module code.</td>
+</tr>
+<tr>
+<td><strong>"Setup Required" when you press Play</strong></td>
+<td>There is no key file yet. Do step 4 first.</td>
+</tr>
+<tr>
+<td><strong>Nothing from the Watcher in Play mode</strong></td>
+<td>It only starts when your project is set to Android.</td>
+</tr>
+<tr>
+<td><strong>The registration screen doesn't open</strong></td>
+<td>Turn on <strong>Auto-Show Setup on Unregistered Devices</strong> and build again. A headset that is already registered doesn't show it.</td>
+</tr>
+<tr>
+<td><strong>The screen has no text</strong></td>
+<td>Import the TextMesh Pro essentials (step 3).</td>
+</tr>
+<tr>
+<td><strong>The buttons don't react</strong></td>
+<td>Check the <code>PlayerHands</code> tag, the collider, the rigidbody and the layers (step 5).</td>
+</tr>
+<tr>
+<td><strong>Your headset isn't in the list</strong></td>
+<td>Add it in the portal first. Headsets that are already registered aren't in the list.</td>
+</tr>
+<tr>
+<td><strong>"Unknown application ID!"</strong></td>
+<td>The app code is wrong, or the app was deleted in the portal.</td>
+</tr>
+<tr>
+<td><strong>"Version missing."</strong></td>
+<td>Fill in a <strong>Version</strong> in the player settings.</td>
+</tr>
+<tr>
+<td><strong>A result isn't in the portal</strong></td>
+<td>Check the module code, that a student is selected for the headset, that the student has the module, and that a practice lasted at least 30 seconds.</td>
+</tr>
+<tr>
+<td><strong>The headset isn't in the Watcher</strong></td>
+<td>Put the headset and the computer on the same network. Guest networks often block devices from seeing each other.</td>
+</tr>
+<tr>
+<td><strong>The live view is blank</strong></td>
+<td>Check that your VR camera has the <strong>MainCamera</strong> tag.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="when-your-license-ends">When your license ends</h2>
+<p>You can still see your apps, modules and results in the portal, but you can't add, change or delete apps and modules anymore. Your apps also disappear from the Launcher. Please contact us if you want to continue.</p>
+<hr />
+<h2 id="questions">Questions?</h2>
+<p>We're happy to help. See <a href="../Troubleshooting/5-need-support/">Need support?</a> for our contact details. Never send your API key along.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+      
+    </article>
+
+    
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+
+
+  
+
+
+<footer class="md-footer tw-footer">
+  <div class="tw-footer__inner md-grid">
+    <a class="tw-footer__brand" href=".." aria-label="Training Workx Help Center">
+      <img src="../assets/logo-white.png" alt="">
+      <span>Help Center</span>
+    </a>
+    <ul class="tw-footer__links">
+      <li>© <span class="tw-year">2026</span> Training Workx
+        <script>document.currentScript.previousElementSibling.textContent = new Date().getFullYear();</script>
+      </li>
+      
+        <li>
+          <a href="https://www.trainingworkx.com" target="_blank" rel="noopener">
+            Website <span class="tw-icon tw-icon--arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </li>
+      
+      
+        <li><a href="../Troubleshooting/5-need-support/">Support</a></li>
+      
+    </ul>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+  
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.suggest"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+  
+
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../assets/javascripts/language-flag.js"></script>
+      
+    
+  </body>
+</html>
