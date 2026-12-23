@@ -87,6 +87,7 @@ What to know about it:
 - `Language` is the English name of the language set for the student, such as `Dutch` or `English`. Without a student it's `Dutch`.
 - `Modules` has all modules of the student, including those of other apps. Use `HasModule` with your own module codes.
 - `Highscore` only means something when `HasPlayed` is true.
+- `Highscore`, `SilverLimit` and `GoldLimit` are percentages or points, depending on the [score type](2-creating-your-app.md#score-types) of the module. A module that is practice only has no score, so don't use them there.
 - The app isn't told when someone chooses another student in the portal. Call `Refresh` each time the student returns to your lobby.
 
 ---

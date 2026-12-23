@@ -6,11 +6,10 @@ Install the Watcher package in your Unity project, connect it to your app in the
 
 ## Install the Watcher package
 
-1. Save the `.tgz` file in a fixed place, for example in a folder inside your Unity project. Unity keeps using the file, so don't delete it.
-2. In Unity, open **Window → Package Manager** (in newer versions: **Window → Package Management → Package Manager**).
-3. Click the **+** button and choose **Install package from tarball**.
-4. Select the `.tgz` file.
-5. Import the TextMesh Pro essentials with **Window → TextMeshPro → Import TMP Essential Resources**. Without them, the texts on the registration screen are missing.
+1. Open your project in Unity.
+2. Go to **Assets → Import Package → Custom Package** and select the `.unitypackage` file you received from us. You can also drag the file into the **Project** window.
+3. Leave everything selected and click **Import**.
+4. Import the TextMesh Pro essentials with **Window → TextMeshPro → Import TMP Essential Resources**. Without them, the texts on the registration screen are missing.
 
 You now have a **TrainingWorkx** menu in Unity.
 
@@ -40,7 +39,7 @@ The Watcher streams the main camera. Make sure your VR camera has the tag **Main
 
 ### Hands
 
-The student or trainer registers the headset by touching buttons in VR. These buttons only react to objects with the tag **PlayerHands**:
+You only need this if you [register your own headsets](4-registering-a-headset.md#register-your-own-headset). That is done by touching buttons in VR. These buttons only react to objects with the tag **PlayerHands**:
 
 1. Add a tag named exactly `PlayerHands` under **Edit → Project Settings → Tags and Layers**.
 2. Give both hands or controllers an object with this tag, a small **Collider** and a **Rigidbody** with **Is Kinematic** turned on.
@@ -48,7 +47,7 @@ The student or trainer registers the headset by touching buttons in VR. These bu
 
 ### Registration screen
 
-Turn on **TrainingWorkx → Watcher → Advanced → Auto-Show Setup on Unregistered Devices**. An unregistered headset then shows the registration screen when your app starts. If you leave it off, the screen only opens when someone selects the headset in the Watcher.
+This is also only for your own headsets. Turn on **TrainingWorkx → Watcher → Advanced → Auto-Show Setup on Unregistered Devices**. An unregistered headset then shows the registration screen when your app starts. If you leave it off, the screen only opens when someone selects the headset in the Watcher.
 
 ### Player settings
 

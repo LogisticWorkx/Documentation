@@ -1287,7 +1287,7 @@
   <span class="md-ellipsis">
     
   
-    4. Registering a headset
+    4. Installing your app
   
 
     
@@ -1407,10 +1407,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#exam-or-practice" class="md-nav__link">
+  <a href="#what-to-send-for-each-score-type" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Exam or practice
+        What to send for each score type
       
     </span>
   </a>
@@ -1418,13 +1418,30 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#steps" class="md-nav__link">
+  <a href="#steps-points-and-questions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Steps
+        Steps, points and questions
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Steps, points and questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feedback
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1588,10 +1605,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#exam-or-practice" class="md-nav__link">
+  <a href="#what-to-send-for-each-score-type" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Exam or practice
+        What to send for each score type
       
     </span>
   </a>
@@ -1599,13 +1616,30 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#steps" class="md-nav__link">
+  <a href="#steps-points-and-questions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Steps
+        Steps, points and questions
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Steps, points and questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feedback
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1672,7 +1706,7 @@
 <p>The results your app sends are shown in the portal, just like those of our own training.</p>
 <hr />
 <h2 id="send-a-result">Send a result</h2>
-<p>Send one result each time a student finishes a module:</p>
+<p>Send one result each time a student finishes a module. Which method you use depends on the <a href="../2-creating-your-app/#score-types">score type</a> of the module:</p>
 <pre><code class="language-csharp">using System.Collections.Generic;
 using UnityEngine;
 using static BackendService;
@@ -1688,13 +1722,12 @@ public class ResultSender : MonoBehaviour
         startTime = Time.realtimeSinceStartup;
     }
 
-    // An exam with a score from 0 to 100
-    public void SendExam(int scorePercentage)
+    // Score type Percentage: a score from 0 to 100, with the steps of the module
+    public void SendPercentage(int scorePercentage)
     {
         var result = CreateResult(true);
         result.scorePercentage = Mathf.Clamp(scorePercentage, 0, 100);
 
-        // The steps of the module, shown with the result in the portal
         result.actions.Add(new DemoActionTransfer
         {
             Text = &quot;Veiligheidsbril opgezet&quot;,
@@ -1714,7 +1747,41 @@ public class ResultSender : MonoBehaviour
         BackendService.PostDemoResult(result);
     }
 
-    // Practice: no score, and only saved from 30 seconds
+    // Score type Points: the points the student collected, with what they were given for
+    public void SendPoints(int points)
+    {
+        var result = CreateResult(true);
+        result.score = points;
+
+        result.actions.Add(new DemoActionTransfer
+        {
+            Text = &quot;Brandblusser gevonden&quot;,
+            TextEnglish = &quot;Found the fire extinguisher&quot;,
+            IsCorrect = true,
+            Score = 250                             // the points for this item
+        });
+
+        BackendService.PostDemoResult(result);
+    }
+
+    // Score type Multiple choice: a score from 0 to 100, with the questions
+    public void SendMultipleChoice(int scorePercentage)
+    {
+        var result = CreateResult(true);
+        result.scorePercentage = Mathf.Clamp(scorePercentage, 0, 100);
+
+        result.actions.Add(new DemoActionTransfer
+        {
+            Text = &quot;Wat doe je als eerste bij brand?&quot;,
+            TextEnglish = &quot;What do you do first in case of fire?&quot;,
+            WasDone = true                          // true = right, false = wrong
+        });
+
+        BackendService.PostDemoResult(result);
+    }
+
+    // Score type Practice only, and practicing a module of another type.
+    // There is no score, and it's only saved from 30 seconds.
     public void SendPractice()
     {
         BackendService.PostDemoResult(CreateResult(false));
@@ -1738,63 +1805,125 @@ public class ResultSender : MonoBehaviour
 </code></pre>
 <p>Always fill in <code>apiKey</code> and <code>deviceSerialNumber</code>, as in the example. The package doesn't do that for you.</p>
 <hr />
-<h2 id="exam-or-practice">Exam or practice</h2>
+<h2 id="what-to-send-for-each-score-type">What to send for each score type</h2>
 <table>
 <thead>
 <tr>
-<th></th>
-<th>Exam (<code>isExam = true</code>)</th>
-<th>Practice (<code>isExam = false</code>)</th>
+<th>Score type</th>
+<th><code>isExam</code></th>
+<th>Score</th>
+<th>Passed</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Score</strong></td>
+<td><strong>Percentage</strong></td>
+<td><code>true</code></td>
 <td><code>scorePercentage</code>, from 0 to 100</td>
-<td>None</td>
+<td>From 55%, unless your company has its own limit</td>
 </tr>
 <tr>
-<td><strong>Passed</strong></td>
-<td>From 55%, unless your company has its own limit</td>
+<td><strong>Points</strong></td>
+<td><code>true</code></td>
+<td><code>score</code>, in points</td>
 <td>Always</td>
 </tr>
 <tr>
-<td><strong>Shortest duration</strong></td>
+<td><strong>Multiple choice</strong></td>
+<td><code>true</code></td>
+<td><code>scorePercentage</code>, from 0 to 100</td>
+<td>From 55%, unless your company has its own limit</td>
+</tr>
+<tr>
+<td><strong>Practice only</strong></td>
+<td><code>false</code></td>
 <td>None</td>
-<td>30 seconds, shorter ones aren't saved</td>
+<td>Always</td>
 </tr>
 </tbody>
 </table>
+<p>Fill in the right field: with <code>scorePercentage</code> in a module with points, or <code>score</code> in a module with a percentage, the result is saved with a score of 0.</p>
+<p>Students can also practice a module of the first three types. Send that result with <code>isExam = false</code>, just like <strong>Practice only</strong>.</p>
+<p>Results with <code>isExam = false</code> are only saved if they lasted at least 30 seconds. An exam has no shortest duration.</p>
 <hr />
-<h2 id="steps">Steps</h2>
-<p>Each item in <code>actions</code> is a step of the module. <code>Text</code> is the Dutch text and <code>TextEnglish</code> the English one; fill in both.</p>
+<h2 id="steps-points-and-questions">Steps, points and questions</h2>
+<p>The items in <code>actions</code> are shown with the result in the portal. <code>Text</code> is the Dutch text and <code>TextEnglish</code> the English one; fill in both.</p>
+<p>What an item is depends on the score type.</p>
+<p><strong>Percentage</strong>: the steps of the module. <code>CorrectOrderIndex</code> is the place of the step in the right order.</p>
 <table>
 <thead>
 <tr>
-<th>In an exam</th>
+<th>Fill in</th>
 <th>Shown as</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>WasDone = true</code></td>
-<td>Done</td>
+<td>Done, with its place in the right order in front of it</td>
 </tr>
 <tr>
 <td><code>WasDone = true</code> and <code>IsWrongOrder = true</code></td>
-<td>Done in the wrong order</td>
+<td>The same. Without <code>CorrectOrderIndex</code> it says <strong>Wrong order</strong></td>
 </tr>
 <tr>
 <td><code>WasDone = false</code></td>
-<td>Skipped</td>
+<td>Forgotten, under <strong>Other mistakes</strong></td>
 </tr>
 <tr>
 <td><code>IsExtraFeedback = true</code></td>
-<td>Extra feedback</td>
+<td>An extra mistake, under <strong>Other mistakes</strong></td>
 </tr>
 </tbody>
 </table>
-<p><code>CorrectOrderIndex</code> is the place of the step in the right order. In practice results, use <code>IsCorrect</code> to show that a step was done, and <code>Duration</code> for how long it took.</p>
+<p>The portal shows the steps in the order in which you add them, so add them in the order the student did them.</p>
+<p><img alt="A result with a percentage, with the steps of the student" src="../../assets/development/result-percentage.png" /></p>
+<p><strong>Points</strong>: what the student got or lost points for.</p>
+<table>
+<thead>
+<tr>
+<th>Fill in</th>
+<th>Shown as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Score = 250</code></td>
+<td>+250</td>
+</tr>
+<tr>
+<td><code>Score = 0</code></td>
+<td>Only the text</td>
+</tr>
+<tr>
+<td><code>Score = -50</code></td>
+<td>-50, in red</td>
+</tr>
+</tbody>
+</table>
+<p>The portal shows -1 to -19 as lost seconds instead of points, so take off at least 20 points at a time. The items aren't added up: send the total in <code>score</code>.</p>
+<p><img alt="A result with points" src="../../assets/development/result-points.png" /></p>
+<p><strong>Multiple choice</strong>: the questions.</p>
+<table>
+<thead>
+<tr>
+<th>Fill in</th>
+<th>Shown as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WasDone = true</code></td>
+<td>Correct</td>
+</tr>
+<tr>
+<td><code>WasDone = false</code></td>
+<td>Wrong</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Practice</strong>, for every score type: the steps the student practiced. Use <code>IsCorrect</code> to show that a step was done, and <code>Duration</code> for how many seconds it took.</p>
+<h3 id="feedback">Feedback</h3>
 <p>The texts in <code>feedback</code> are put behind each other without a space or new line, so add those yourself if you send more than one.</p>
 <hr />
 <h2 id="checking-that-it-worked">Checking that it worked</h2>

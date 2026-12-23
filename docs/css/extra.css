@@ -487,6 +487,8 @@ body
     /* "DOCUMENTATION" above the navigation, instead of the site name */
     .md-sidebar--primary .md-nav--primary > .md-nav__title
     {
+        /* Scrolls along with the navigation; it has no background, so staying in place would put it over the links */
+        position: static;
         margin: 0 0 .7rem;
         padding: 0 1.2rem;
         font-size: 0;
