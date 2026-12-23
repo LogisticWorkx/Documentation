@@ -6,6 +6,8 @@ Your app can ask which student is using the headset, in which language, and whic
 
 ## Get the student, language and modules
 
+Are your scripts in their own assembly definition? Then add **TrainingWorkx.Watcher.Runtime** to its **Assembly Definition References**. Otherwise Unity can't find `BackendService`.
+
 Put this script on an object in your lobby or menu:
 
 ```csharp
@@ -86,7 +88,7 @@ What to know about it:
 - `StudentNumber` is the staff number of the student. It's `Anonymous` when no student is selected for the headset.
 - `Language` is the English name of the language set for the student, such as `Dutch` or `English`. Without a student it's `Dutch`.
 - `Modules` has all modules of the student, including those of other apps. Use `HasModule` with your own module codes.
-- `Highscore` only means something when `HasPlayed` is true.
+- `HasPlayed` is also true when the student only practiced. `Highscore` is then 0.
 - `Highscore`, `SilverLimit` and `GoldLimit` are percentages or points, depending on the [score type](2-creating-your-app.md#score-types) of the module. A module that is practice only has no score, so don't use them there.
 - The app isn't told when someone chooses another student in the portal. Call `Refresh` each time the student returns to your lobby.
 
@@ -130,4 +132,4 @@ public class StudentSwitcher : MonoBehaviour
 }
 ```
 
-`RequestPossibleUsers` fails when the headset isn't linked to a class. For more information, see [Setting up students](../TrainingPortal/1-setting-up-students.md).
+`RequestPossibleUsers` fails when the headset isn't linked to a class or to all students. For more information, see [Setting up students](../TrainingPortal/1-setting-up-students.md).

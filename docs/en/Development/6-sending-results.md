@@ -98,7 +98,7 @@ public class ResultSender : MonoBehaviour
             moduleUniqueId = moduleCode,
             isExam = isExam,
             durationSeconds = Mathf.RoundToInt(Time.realtimeSinceStartup - startTime),
-            language = "English",
+            language = "English",                   // the language the student trained in
             actions = new List<DemoActionTransfer>(),
             feedback = new List<string>()
         };
@@ -114,9 +114,9 @@ Always fill in `apiKey` and `deviceSerialNumber`, as in the example. The package
 
 | Score type | `isExam` | Score | Passed |
 | --- | --- | --- | --- |
-| **Percentage** | `true` | `scorePercentage`, from 0 to 100 | From 55%, unless your company has its own limit |
+| **Percentage** | `true` | `scorePercentage`, from 0 to 100 | From 55%, or from the gold limit if your company set its own for the module |
 | **Points** | `true` | `score`, in points | Always |
-| **Multiple choice** | `true` | `scorePercentage`, from 0 to 100 | From 55%, unless your company has its own limit |
+| **Multiple choice** | `true` | `scorePercentage`, from 0 to 100 | From 55%, or from the gold limit if your company set its own for the module |
 | **Practice only** | `false` | None | Always |
 
 Fill in the right field: with `scorePercentage` in a module with points, or `score` in a module with a percentage, the result is saved with a score of 0.
@@ -176,6 +176,8 @@ The texts in `feedback` are put behind each other without a space or new line, s
 ## Checking that it worked
 
 `BackendService.OnDemoResultSubmitted` tells you if our server **received** the result. It doesn't tell you if the result was **saved**: it also reports success when, for example, the module code is wrong. While you're developing, always check in the portal that the result is there.
+
+Don't send a result again yourself when sending fails. The package keeps it and does that for you.
 
 ---
 

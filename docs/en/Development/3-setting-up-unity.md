@@ -11,7 +11,9 @@ Install the Watcher package in your Unity project, connect it to your app in the
 3. Leave everything selected and click **Import**.
 4. Import the TextMesh Pro essentials with **Window → TextMeshPro → Import TMP Essential Resources**. Without them, the texts on the registration screen are missing.
 
-You now have a **TrainingWorkx** menu in Unity.
+You now have a **TrainingWorkx** menu in Unity. Do you get errors after importing? Check in the Package Manager that **Unity UI** and Unity's built-in modules are turned on.
+
+Are your scripts in their own assembly definition? Then add **TrainingWorkx.Watcher.Runtime** to its **Assembly Definition References**. Otherwise Unity can't find `BackendService`.
 
 ---
 

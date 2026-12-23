@@ -32,7 +32,7 @@ A module is one training in your app. Results are always saved for a module.
 
 2. Enter a **Name** and choose the **App** it belongs to.
 3. Choose the **Score type**, see below.
-4. Set the **Score for silver** and **Score for gold**. A module that is practice only doesn't have these.
+4. Set the **Score for silver** and **Score for gold**. Gold has to be higher than silver. A module that is practice only doesn't have these.
 5. Click **Create**.
 
 ![The form for a new module](../assets/development/new-module.png)
@@ -52,7 +52,7 @@ The score type decides which score your app sends, and how the portal shows it:
 
 Students can also practice modules of the first three types, without a score.
 
-Choose the type before students use the module. You can change it later, but scores that were already saved aren't converted: 80% becomes 80 points. Did you set your own silver and gold limits in the module settings of your company? Change those as well.
+Choose the type before students use the module. You can change it later, but scores that were already saved aren't converted: 80% becomes 80 points. If your company set its own silver and gold limits for the module, those go back to the standard when you switch between percentages and points.
 
 What your app has to send for each type is explained in [Sending results](6-sending-results.md#what-to-send-for-each-score-type).
 

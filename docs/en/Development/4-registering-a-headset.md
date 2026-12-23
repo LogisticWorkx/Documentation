@@ -34,3 +34,13 @@ Skip this step for headsets from us. You register your own headset once:
 4. Choose the name of the headset on the registration screen and confirm.
 
 After you close the registration screen, the current scene is loaded again. Your other apps on the same headset use the same registration.
+
+A new headset gets one of your students automatically. Choose the right student in the portal before you test, otherwise the results are saved for someone else.
+
+To register a headset again, choose **Register device again** for it under **Training → Devices** and choose its name again on the headset.
+
+---
+
+## Testing in Unity
+
+In Play mode, your computer counts as a headset too. Add a separate device for it in the portal, and register it once in Play mode by touching the buttons with your hands in VR. Until then, your app gets no student data and results aren't saved.

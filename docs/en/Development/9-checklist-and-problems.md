@@ -30,6 +30,7 @@ Before you start using your app, check that:
 | **Your own headset isn't in the list** | Add it in the portal first. Headsets that are already registered aren't in the list. |
 | **"Unknown application ID!"** | The app code is wrong, or the app was deleted in the portal. |
 | **"Version missing."** | Fill in a **Version** in the player settings. |
+| **Unity can't find `BackendService`** | Your scripts are in their own assembly definition. See [Using student data](5-using-student-data.md). |
 | **A result isn't in the portal** | Check the module code, that a student is selected for the headset, that the student has the module, and that a practice lasted at least 30 seconds. |
 | **A result has a score of 0** | Send the score that belongs to the score type of the module: `score` for **Points**, `scorePercentage` for **Percentage** and **Multiple choice**. See [Sending results](6-sending-results.md#what-to-send-for-each-score-type). |
 | **The headset isn't in the Watcher** | Put the headset and the computer on the same network. Guest networks often block devices from seeing each other. |
