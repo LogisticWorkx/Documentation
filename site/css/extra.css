@@ -436,6 +436,8 @@ body
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(4) { --tw-icon: url("../assets/icons/monitor.svg"); }
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(5) { --tw-icon: url("../assets/icons/download.svg"); }
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(6) { --tw-icon: url("../assets/icons/wrench.svg"); }
+/* Development, only there on its own pages (hidden_nav in mkdocs.yml) */
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(7) { --tw-icon: url("../assets/icons/code.svg"); }
 
 @media screen and (min-width: 76.25em)
 {

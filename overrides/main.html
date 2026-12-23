@@ -61,10 +61,12 @@
             <li aria-current="page">{{ tw.clean_title(page.title) }}</li>
           </ol>
         </nav>
+        {% if not page.meta.hidden %}
         <a class="tw-print" href="{{ pdf | url }}" download title="{{ tw.t('download_pdf') }}" aria-label="{{ tw.t('download_pdf') }}">
           {{ tw.icon("printer") }}
           <span>{{ tw.t("pdf") }}</span>
         </a>
+        {% endif %}
       </div>
     {% endif %}
 

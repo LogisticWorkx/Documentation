@@ -1,0 +1,62 @@
+# Setting up Unity
+
+Install the Watcher package in your Unity project, connect it to your app in the portal and prepare your project.
+
+---
+
+## Install the Watcher package
+
+1. Save the `.tgz` file in a fixed place, for example in a folder inside your Unity project. Unity keeps using the file, so don't delete it.
+2. In Unity, open **Window → Package Manager** (in newer versions: **Window → Package Management → Package Manager**).
+3. Click the **+** button and choose **Install package from tarball**.
+4. Select the `.tgz` file.
+5. Import the TextMesh Pro essentials with **Window → TextMeshPro → Import TMP Essential Resources**. Without them, the texts on the registration screen are missing.
+
+You now have a **TrainingWorkx** menu in Unity.
+
+---
+
+## Enter your API key and app code
+
+1. Switch your project to **Android** in the build settings.
+2. Go to **TrainingWorkx → Watcher → Advanced → API Key Setup**.
+3. Paste your key in **API Key**. You find it in the portal under **Development → API key**.
+4. Paste your **App code** from the portal in **Application ID**.
+5. Click **Setup API Key**.
+
+Unity checks both with our server and then creates the file `Assets/Resources/watcher_api.bytes`. Until that file exists, you can't enter Play mode.
+
+Did you get a new key? Do these steps again, build your app again and install it on all your headsets.
+
+---
+
+## Prepare your project
+
+You don't have to add anything from the package to your scenes. The Watcher starts by itself with your app and stays active when you change scenes. Your project does need the following:
+
+### Camera
+
+The Watcher streams the main camera. Make sure your VR camera has the tag **MainCamera**, and that no other active camera has it.
+
+### Hands
+
+The student or trainer registers the headset by touching buttons in VR. These buttons only react to objects with the tag **PlayerHands**:
+
+1. Add a tag named exactly `PlayerHands` under **Edit → Project Settings → Tags and Layers**.
+2. Give both hands or controllers an object with this tag, a small **Collider** and a **Rigidbody** with **Is Kinematic** turned on.
+3. Make sure the layer of the hands can collide with the **UI** layer. The buttons are on that layer.
+
+### Registration screen
+
+Turn on **TrainingWorkx → Watcher → Advanced → Auto-Show Setup on Unregistered Devices**. An unregistered headset then shows the registration screen when your app starts. If you leave it off, the screen only opens when someone selects the headset in the Watcher.
+
+### Player settings
+
+Under **Edit → Project Settings → Player → Android**:
+
+- Fill in a **Version**. The portal shows which version is on each headset, and refuses an app without one.
+- Set **Internet Access** to **Require**.
+- Set **Write Permission** to **External (SDCard)**. The headset saves its registration in its Documents folder, so it's still there after you reinstall your app.
+- Use **IL2CPP** as scripting backend and **ARM64** as target architecture.
+
+Because of the package, Unity also adds the Android permissions for the camera, microphone and Bluetooth to your app, so the headset may ask for them. The live view doesn't need them.

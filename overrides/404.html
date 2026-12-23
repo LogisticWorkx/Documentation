@@ -1,0 +1,31 @@
+{#- The page for addresses that don't exist. There's one per language, see hooks/not_found_page.py -#}
+{% extends "main.html" %}
+
+{% import "partials/tw-labels.html" as tw with context %}
+
+{% block extrahead %}
+  {{- super() }}
+  <meta name="robots" content="noindex">
+  {% if config.theme.language == "en" %}
+    {#- GitHub Pages shows this English page for every missing address: go to the one of the language in the address -#}
+    <script>
+      (function ()
+      {
+        var language = location.pathname.match(/^\/(nl|de|fr)(\/|$)/);
+        if (language && location.pathname !== "/" + language[1] + "/404.html")
+          location.replace("/" + language[1] + "/404.html");
+      })();
+    </script>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {#- Tall enough for the menu next to it: its background is as tall as the text on the page -#}
+  <div style="min-height: calc(100vh - 9.6rem); padding-top: 2.5rem">
+    <h1>{{ tw.t("not_found_title") }}</h1>
+    <p>{{ tw.t("not_found_text") }}</p>
+    {% if nav.homepage %}
+      <p><a href="{{ nav.homepage.url | url }}">{{ tw.t("not_found_link") }}</a></p>
+    {% endif %}
+  </div>
+{% endblock %}
