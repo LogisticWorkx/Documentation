@@ -1734,7 +1734,8 @@
 <li>Leave everything selected and click <strong>Import</strong>.</li>
 <li>Import the TextMesh Pro essentials with <strong>Window → TextMeshPro → Import TMP Essential Resources</strong>. Without them, the texts on the registration screen are missing.</li>
 </ol>
-<p>You now have a <strong>TrainingWorkx</strong> menu in Unity.</p>
+<p>You now have a <strong>TrainingWorkx</strong> menu in Unity. Do you get errors after importing? Check in the Package Manager that <strong>Unity UI</strong> and Unity's built-in modules are turned on.</p>
+<p>Are your scripts in their own assembly definition? Then add <strong>TrainingWorkx.Watcher.Runtime</strong> to its <strong>Assembly Definition References</strong>. Otherwise Unity can't find <code>BackendService</code>.</p>
 <hr />
 <h2 id="enter-your-api-key-and-app-code">Enter your API key and app code</h2>
 <ol>
